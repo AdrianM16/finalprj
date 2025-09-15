@@ -10,7 +10,7 @@
       <div class="col-md-4 mb-4">
         <div class="card h-100 shadow-sm border-0">
           <img
-            src="https://images.pexels.com/photos/260447/pexels-photo-260447.jpeg"
+            src="https://sportsedtv.com/img/blog/how-to-learn-taekwondo_161eb0d047760e.png"
             class="card-img-top"
             alt="Beginner Training"
           />
@@ -27,7 +27,7 @@
       <div class="col-md-4 mb-4">
         <div class="card h-100 shadow-sm border-0">
           <img
-            src="https://images.pexels.com/photos/704555/pexels-photo-704555.jpeg"
+            src="https://www.rockstaracademy.com/lib/images/news/Kyorugi%20Unveiled%20The%20Thrill%20of%20Taekwondo%20Sparring.jpg"
             class="card-img-top"
             alt="Advanced Classes"
           />
@@ -44,7 +44,7 @@
       <div class="col-md-4 mb-4">
         <div class="card h-100 shadow-sm border-0">
           <img
-            src="https://images.pexels.com/photos/2261477/pexels-photo-2261477.jpeg"
+            src="https://sixthsensemma.com/wp-content/uploads/2025/02/Add-a-heading-1-1024x597.png"
             class="card-img-top"
             alt="Kids and Youth Program"
           />
@@ -63,7 +63,7 @@
       <div class="col-md-6 mb-4">
         <div class="card h-100 shadow-sm border-0">
           <img
-            src="https://images.pexels.com/photos/2908175/pexels-photo-2908175.jpeg"
+            src="https://pacificinternationaltaekwondo.com.au/wp-content/uploads/2019/09/Girls-defence.jpg"
             class="card-img-top"
             alt="Self Defense"
           />

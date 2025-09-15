@@ -44,19 +44,19 @@ export default {
           title: "Traditional Forms (Poomsae)",
           caption: "Precision and discipline in every movement.",
           image:
-            "https://images.pexels.com/photos/8849776/pexels-photo-8849776.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://taekwondoking.com/wp-content/uploads/2024/02/List-of-All-TKD-FormsTaekwondo-Forms-Poomsae.webp",
         },
         {
           title: "Sparring Session",
           caption: "Training with partners to sharpen reflexes.",
           image:
-            "https://images.pexels.com/photos/704555/pexels-photo-704555.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://i.ytimg.com/vi/z5HoTNmLjUA/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGGUgUihGMA8%3D&rs=AOn4CLCF1ykzTDwgwtHpxjYmjkS7dW0q4w",
         },
         {
           title: "Belt Ceremony",
           caption: "Celebrating progress in the journey of learning.",
           image:
-            "https://images.pexels.com/photos/8849771/pexels-photo-8849771.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://sammamishindependent.com/wp-content/uploads/2022/06/Amy-Everson-Taekwondo-1200x900.jpg",
         },
         {
           title: "Kids in Training",
@@ -68,7 +68,7 @@ export default {
           title: "Olympic Stage",
           caption: "Taekwondo as an official Olympic sport.",
           image:
-            "https://images.pexels.com/photos/1765033/pexels-photo-1765033.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/SU66QMK7QVJBXE76L4EU275XFU.jpg",
         },
         {
           title: "Breaking Boards",
@@ -80,13 +80,13 @@ export default {
           title: "Team Demonstration",
           caption: "Unity and synchronization in martial arts display.",
           image:
-            "https://images.pexels.com/photos/8849773/pexels-photo-8849773.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://www.worldtaekwondo.org/wp-content/uploads/2016/08/시범단-시범1.jpg",
         },
         {
           title: "Meditation & Respect",
           caption: "Martial arts also teach humility and focus.",
           image:
-            "https://images.pexels.com/photos/8849770/pexels-photo-8849770.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://tkdkims.com/wp-content/uploads/2023/01/Class-Respect.jpg",
         },
       ],
     };
