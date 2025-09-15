@@ -72,7 +72,7 @@ export default {
             "Taekwondo originated in Korea and was influenced by ancient martial arts such as Taekkyeon. It emphasizes discipline, respect, and self-defense while promoting health and character development. Today, Taekwondo is practiced worldwide and is celebrated as both a martial art and an Olympic discipline.",
           date: "September 2025",
           image:
-            "https://images.pexels.com/photos/4754141/pexels-photo-4754141.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://warrioracademy.ae/wp-content/uploads/2023/11/Origin-of-Taekwondo.jpg",
         },
         {
           title: "Benefits of Practicing Taekwondo",
@@ -82,7 +82,7 @@ export default {
             "Taekwondo provides holistic benefits. Physically, it increases flexibility, cardiovascular health, and endurance. Mentally, it sharpens focus, builds self-confidence, and cultivates discipline. Many practitioners highlight the sense of community and belonging they experience in dojangs (training halls).",
           date: "September 2025",
           image:
-            "https://images.pexels.com/photos/8849774/pexels-photo-8849774.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://i.ytimg.com/vi/G-CyoT2V2Yc/sddefault.jpg",
         },
         {
           title: "The Belt Ranking System",
@@ -92,7 +92,7 @@ export default {
             "In Taekwondo, belts symbolize progression. Beginners start with white, representing a blank slate, and move through yellow, green, blue, red, and black. Each stage reflects not only skill improvement but also growth in discipline and respect. A black belt signifies mastery but also the start of deeper learning.",
           date: "September 2025",
           image:
-            "https://images.pexels.com/photos/8849771/pexels-photo-8849771.jpeg?auto=compress&cs=tinysrgb&w=800",
+            "https://beltsintaekwondo.com/wp-content/uploads/2024/07/ITF-Belts-colors-and-ranks-chart-.webp",
         },
       ],
       selectedPost: {},

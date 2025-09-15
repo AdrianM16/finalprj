@@ -14,7 +14,7 @@
         continuously participating in national and international competitions.
       </p>
       <img 
-        src="https://images.pexels.com/photos/8849776/pexels-photo-8849776.jpeg?auto=compress&cs=tinysrgb&w=800" 
+        src="https://www.clubtaekwondosantjust.com/wp-content/uploads/2023/10/DSC00515-1536x864.jpg" 
         alt="Taekwondo History" 
         class="img-fluid rounded shadow-sm mt-3 mx-auto d-block"
       />
@@ -65,13 +65,13 @@ export default {
           name: "Master Kim",
           title: "5th Dan Black Belt",
           bio: "Over 20 years of experience teaching Taekwondo, specializing in forms and sparring.",
-          image: "https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg?auto=compress&cs=tinysrgb&w=800"
+          image: "https://johantaekwondo.com/wp-content/uploads/2016/11/Copy-of-0N9A2550_EDITED-scaled.jpg"
         },
         {
           name: "Coach Maria",
           title: "National Team Athlete, SEA Games Medalist",
           bio: "Expert in competition training, coaching students to excel at national and international tournaments.",
-          image: "https://images.pexels.com/photos/848618/pexels-photo-848618.jpeg?auto=compress&cs=tinysrgb&w=800"
+          image: "https://media.philstar.com/photos/2020/06/20/taekwondogeneric_2020-06-20_14-58-17.jpg"
         },
       ],
       values: [

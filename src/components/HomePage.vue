@@ -16,7 +16,7 @@
       <div class="row align-items-center">
         <div class="col-md-6 mb-4">
           <img
-            src="https://images.pexels.com/photos/704555/pexels-photo-704555.jpeg"
+            src="https://sportsedtv.com/img/blog/the-evolution-of-taekwondo-reflections-on-the-world-championships-over-the-years_164be6e2a1ef0a.png"
             class="img-fluid rounded shadow"
             alt="Taekwondo Training"
           />
@@ -59,7 +59,7 @@
         <div class="col-md-4 mb-4">
           <div class="card h-100 shadow-sm border-0">
             <img
-              src="https://images.pexels.com/photos/2261477/pexels-photo-2261477.jpeg"
+              src="https://akulatkd.com/wp-content/uploads/2023/02/Parents-Guide-to-Taekwondo-600-%C3%97-300-px.png"
               class="card-img-top"
               alt="Kids Program"
             />
@@ -75,7 +75,7 @@
         <div class="col-md-4 mb-4">
           <div class="card h-100 shadow-sm border-0">
             <img
-              src="https://images.pexels.com/photos/2908175/pexels-photo-2908175.jpeg"
+              src="https://kwonsmartialarts.com/lovable-uploads/teen-adult-taekwondo-class-group-training.webp"
               class="card-img-top"
               alt="Teens & Adults"
             />
@@ -91,7 +91,7 @@
         <div class="col-md-4 mb-4">
           <div class="card h-100 shadow-sm border-0">
             <img
-              src="https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg"
+              src="https://asa-oregon.com/wp-content/uploads/2023/04/taekwondo-7.jpg"
               class="card-img-top"
               alt="Competition Training"
             />
